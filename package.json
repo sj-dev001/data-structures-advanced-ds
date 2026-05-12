@@ -1,0 +1,11 @@
+{
+  "name": "data-structures-advanced-ds",
+  "version": "1.0.0",
+  "description": "Graph implementation with DFS and BFS traversals using an adjacency list.",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "license": "ISC"
+}
